@@ -1,17 +1,10 @@
 <div align="center">
 
-<!-- ===== NAME BANNER: Dark / Light ===== -->
+<!-- ===== SEAMLESS HEADER WAVE: Dark / Light ===== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=50&duration=1&pause=99999&color=FFFFFF&background=1a1040&center=true&vCenter=true&repeat=false&width=900&height=120&lines=Sim+Pengseang" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=50&duration=1&pause=99999&color=FFFFFF&background=6d28d9&center=true&vCenter=true&repeat=false&width=900&height=120&lines=Sim+Pengseang" />
-  <img width="100%" src="https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=50&duration=1&pause=99999&color=FFFFFF&background=1a1040&center=true&vCenter=true&repeat=false&width=900&height=120&lines=Sim+Pengseang" />
-</picture>
-
-<!-- ===== WAVE: Dark / Light ===== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:1a1040,100:302b63&height=80&section=header&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,100:8b5cf6&height=80&section=header&animation=fadeIn" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1040,100:302b63&height=80&section=header&animation=fadeIn" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=1a1040&height=200&section=header&text=Sim%20Pengseang&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=6d28d9&height=200&section=header&text=Sim%20Pengseang&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a1040&height=200&section=header&text=Sim%20Pengseang&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
 </picture>
 
 <!-- ===== TYPING SVG: Dark / Light ===== -->
@@ -208,30 +201,14 @@ fun_fact: If I have to run it twice, I automate it into a GitOps pipeline 🚀
 
 ---
 
-## 🏆 GitHub Trophies
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<!-- Trophies: Dark / Light -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=seang454&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=seang454&theme=flat&no-frame=true&no-bg=true&margin-w=4&column=7" />
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=seang454&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7" />
-</picture>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<!-- Activity Graph: Dark / Light -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=seang454&bg_color=0d1117&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true&area_color=302b63" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=seang454&bg_color=f5f3ff&color=6d28d9&line=6d28d9&point=1e1b4b&area=true&hide_border=true&area_color=c7d2fe" />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=seang454&bg_color=0d1117&color=A78BFA&line=A78BFA&point=ffffff&area=true&hide_border=true&area_color=302b63" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/seang454/seang454/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/seang454/seang454/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/seang454/seang454/output/github-snake-dark.svg" />
 </picture>
 
 </div>
@@ -256,9 +233,9 @@ fun_fact: If I have to run it twice, I automate it into a GitOps pipeline 🚀
 
 <!-- ===== FOOTER WAVE: Dark / Light ===== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:1a1040&height=120&section=footer&animation=fadeIn" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:6d28d9&height=120&section=footer&animation=fadeIn" />
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,100:1a1040&height=120&section=footer&animation=fadeIn" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=1a1040&height=120&section=footer&animation=fadeIn" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=6d28d9&height=120&section=footer&animation=fadeIn" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a1040&height=120&section=footer&animation=fadeIn" />
 </picture>
 
 **⭐ Let's connect and build something scalable together! 🚀**
